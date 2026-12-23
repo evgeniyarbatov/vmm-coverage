@@ -1,5 +1,7 @@
 # vmm-coverage
 
+> **Archived.** Made for the September 2026 race and no longer updated. The site stays online.
+
 Approximate cell-tower density along a VMM course GPX (OpenCellID + public sources).
 
 **What this is:** a personal recon tool — before race day, see where along the track
